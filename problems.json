@@ -9,7 +9,7 @@
     "description": "Find the sum of the integer bases b > 9 for which 17₍b₎ divides 97₍b₎.",
     "statement": "For integers b > 9, the base-b numerals 17₍b₎ and 97₍b₎ satisfy 17₍b₎ | 97₍b₎. Find the sum of all possible values of b.",
     "keywords": "number theory divisibility bases place value",
-    "video": "videos/2025-AIME-1-Problem-1.mp4"
+    "video": "2025-AIME-1-Problem-1.mp4"
   },
   {
     "id": "2025-i-2",
@@ -21,6 +21,6 @@
     "description": "Use similar triangles and equal-area comparisons to find the heptagon's area.",
     "statement": "In △ABC, points A, D, E, B divide AB into lengths 4, 16, 8, and points A, F, G, C divide AC into lengths 13, 52, 26. M is the reflection of D across F, and N is the reflection of G across E. If quadrilateral DEGF has area 288, find the area of heptagon AFNBCEM.",
     "keywords": "geometry similarity area trapezoid reflection",
-    "video": "videos/2025-AIME-I-Problem-2.mp4"
+    "video": "2025-AIME-I-Problem-2.mp4"
   }
 ]
