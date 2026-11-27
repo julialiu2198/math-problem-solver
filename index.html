@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      name="description"
+      content="Narrated video solutions to AIME and other competition math problems."
+    >
+    <title>2025 AIME I — Video Solutions | Math Problem Solver</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#" aria-label="Math Problem Solver home">
+        <span class="brand-mark" aria-hidden="true">∑</span>
+        <span>Math Problem Solver</span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#archive">Problem archive</a>
+        <a href="#about">How it works</a>
+      </nav>
+      <a class="header-cta" href="#archive">Explore solutions <span aria-hidden="true">↗</span></a>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-dot"></span> COMPETITION MATH, MADE CLEAR</p>
+          <h1 id="hero-title">2025 AIME I.<br><span>Watch and learn.</span></h1>
+          <p class="hero-description">
+            Watch narrated video solutions for AIME problems.
+            Start with Problems 1 and 2.
+          </p>
+          <a class="primary-button" href="#archive">Browse the archive <span aria-hidden="true">↓</span></a>
+          <div class="hero-note">
+            <span class="note-icon" aria-hidden="true">✳</span>
+            <span>Built for curious problem solvers</span>
+          </div>
+        </div>
+        <aside class="hero-art" aria-label="A sample algebra solution">
+          <div class="art-topline">
+            <span>ON THE BOARD</span>
+            <span class="live-dot" aria-hidden="true"></span>
+          </div>
+          <div class="art-equation">17<sub>b</sub> = b + 7</div>
+          <div class="art-rule"></div>
+          <div class="art-equation secondary">b + 7 &nbsp;|&nbsp; 56</div>
+          <div class="art-answer">
+            <span class="answer-check" aria-hidden="true">✓</span>
+            <span>Two valid bases</span>
+            <strong>21 &amp; 49</strong>
+          </div>
+          <span class="art-spark spark-one" aria-hidden="true">✳</span>
+          <span class="art-spark spark-two" aria-hidden="true">✳</span>
+        </aside>
+        <div class="hero-stamp" aria-hidden="true">THINK<br>DEEPLY<br><span>✳</span></div>
+      </section>
+
+      <section class="archive section-wrap" id="archive" aria-labelledby="archive-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">THE LIBRARY</p>
+            <h2 id="archive-title">2025 AIME I <span>solutions</span></h2>
+          </div>
+          <p class="archive-count"><strong id="result-count">2</strong> video solutions</p>
+        </div>
+
+        <div class="problem-directory-header" aria-hidden="true">
+          <span>2025 AIME I Problems</span>
+          <span>Video Solutions</span>
+        </div>
+        <div class="problem-directory" id="problem-grid" aria-live="polite"></div>
+        <p class="empty-state" id="empty-state" hidden>No AIME problems are available yet.</p>
+        <div class="archive-foot">
+          <span class="foot-line"></span>
+          <p>Problems 1–2 are available now. 2024 AIME I can be added next.</p>
+          <span class="foot-line"></span>
+        </div>
+      </section>
+
+      <section class="about section-wrap" id="about" aria-labelledby="about-title">
+        <div class="about-number">01 <span>/ THE APPROACH</span></div>
+        <div class="about-content">
+          <h2 id="about-title">Learn the method.<br><span>Watch the solution.</span></h2>
+          <p>
+            Competition problems reward the right observation. Each solution
+            is explained clearly in a narrated video, so you can follow the
+            reasoning and use the same ideas on your next problem.
+          </p>
+        </div>
+        <div class="about-mark" aria-hidden="true">∴</div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="brand footer-brand" href="#">
+        <span class="brand-mark" aria-hidden="true">∑</span>
+        <span>Math Problem Solver</span>
+      </a>
+      <span>Made for the joy of solving.</span>
+      <a href="#archive">Back to problems ↑</a>
+    </footer>
+
+    <dialog class="solution-dialog" id="solution-dialog" aria-labelledby="dialog-title">
+      <form method="dialog">
+        <button class="dialog-close" aria-label="Close solution">×</button>
+      </form>
+      <div id="dialog-content"></div>
+    </dialog>
+  </body>
+</html>
